@@ -41,7 +41,8 @@ EDITOR=nvim
 # export GOPATH=$HOME/code/go
 # export PATH="$GOPATH/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$HOME/.elan/env:$PATH"
+export PATH="$HOME/.elan/bin:$PATH"
+export PATH="$HOME/.rokit/bin:$PATH"
 [[ -f "$HOME/.cargo/env" ]] && source "$HOME/.cargo/env"
 
 # command history
