@@ -11,6 +11,9 @@
 
 set $mod Mod4
 
+# refresh rate
+exec_always --no-startup-id xrandr --output DP-2 --mode 1920x1080 --rate 144
+
 # Background
 # Restore the wallpaper last applied in azote (it saves it to ~/.fehbg on X11)
 exec --no-startup-id ~/.fehbg
@@ -36,6 +39,8 @@ exec --no-startup-id dex-autostart --autostart --environment i3
 
 # xss-lock grabs a logind suspend inhibit lock and will use i3lock to lock the
 # screen before suspend. Use loginctl lock-session to lock your screen.
+# Lock after 1 hour idle (xss-lock fires when the X screensaver activates)
+exec_always --no-startup-id xset s 3600 3600
 exec --no-startup-id xss-lock --transfer-sleep-lock -- ~/.config/i3/lock.sh --nofork
 
 # NetworkManager is the most popular way to manage wireless networks on Linux,
